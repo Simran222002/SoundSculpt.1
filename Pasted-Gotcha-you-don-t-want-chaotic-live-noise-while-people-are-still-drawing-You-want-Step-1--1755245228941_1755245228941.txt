@@ -1,0 +1,62 @@
+Gotcha — you don’t want chaotic “live noise” while people are still drawing.
+You want:
+
+**Step 1:** User paints →
+**Step 2:** AI takes the final painting →
+**Step 3:** AI turns it into a *beautiful, relaxing, happy* soundtrack →
+**Step 4:** Combine painting + soundtrack into a shareable art video.
+
+Here’s the **updated prompt** that matches that flow:
+
+---
+
+## **Refined Prompt for AI Builder**
+
+> Build a web application called **“The Sound of My Day”** where users first paint their mood on a digital canvas, and after they finish, AI generates a *calm, happy, and relaxing soundtrack* that matches their artwork.
+>
+> **Core Flow:**
+>
+> 1. **Landing Page**
+>
+>    * Fullscreen gradient animation that shifts slowly between warm, soft colors.
+>    * Big headline: “Paint your day. Hear your peace.” in modern, elegant typography.
+>    * Minimalist layout with a single button: **“Start Painting”**.
+> 2. **Painting Phase**
+>
+>    * HTML Canvas for freehand drawing with mouse or touch.
+>    * Color palette labeled with moods (Happy Yellow, Calm Blue, Hopeful Green, Joyful Pink).
+>    * No sound plays while painting — just a focused, calm drawing experience.
+> 3. **Sound Generation Phase**
+>
+>    * When the user clicks **“Finish”**, the app analyzes their colors, brush styles, and patterns.
+>    * AI maps these features to a relaxing soundtrack:
+>
+>      * Calm tones (soft piano, warm pads, light strings).
+>      * Happy melodies (major keys, gentle rhythm).
+>    * No loud or jarring sounds — only peaceful, uplifting music.
+> 4. **Playback & Sharing**
+>
+>    * Display their artwork in a simple frame with the soundtrack playing.
+>    * Option to save as an MP4 (art + sound) or share directly to Instagram Stories and social media.
+>    * Include a small caption: “This is what my day sounds like.”
+> 5. **Design Style**
+>
+>    * Soft gradients, smooth animations, glowing buttons, large elegant fonts.
+>    * Minimal but artistic interface that feels calming and premium.
+>    * Fully responsive for mobile and desktop.
+>
+> **Technical Details:**
+>
+> * HTML, CSS, JavaScript (p5.js for painting).
+> * Use Tone.js, Magenta.js, or a pre-generated relaxing soundbank for music.
+> * Hostable for free on Vercel, Netlify, or GitHub Pages.
+> * Works smoothly without lag.
+>
+> **Goal:** A calming, shareable art experience where painting leads to a personalized, peaceful soundtrack — something people want to post and revisit.
+
+---
+
+If you use this version in **Lovable**, **Replit AI**, or **Glitch**, it should focus on **post-paint sound creation** instead of messy real-time noise.
+
+I can also make you a **fast AI-builder-friendly condensed version** so Lovable doesn’t choke on details but still gets your vision right.
+Want me to prepare that short version next?
